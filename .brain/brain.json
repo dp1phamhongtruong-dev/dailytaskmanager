@@ -1,0 +1,10 @@
+{
+  "project": {
+    "name": "dailytaskmanager",
+    "description": "App giúp tôi có thể quản lý tất cả các task tôi cần làm hằng ngày, phân định rõ Gấp-Cần làm ngay, Không Gấp - Không cần làm ngay.",
+    "created_at": "2026-05-19T16:14:12+07:00"
+  },
+  "tech_stack": [],
+  "features": [],
+  "decisions": []
+}
